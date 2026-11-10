@@ -2,15 +2,15 @@
 
 **AI Engineer**
 
-Hello. I’m an engineer who enjoys working on complex data and AI problems. Right now, I’m an AI Engineer at **iLabs**, alongside five years of independent freelancing across AI, web, mobile, and IoT.
+I’m an AI Engineer at **iLabs**, working on AI agents, data pipelines, and backend systems. Alongside full-time work, I’ve spent the past five years freelancing on web, mobile, IoT, and machine learning projects.
 
-My approach to engineering is simple: understand the domain deeply before writing code. I spend a lot of time reading and implementing research papers so I can treat AI models less like mysterious "black boxes" and more like practical, reliable tools. Whether I am simulating a factory workflow, shaping data streams, or building autonomous agents, I like making complex systems feel simple and useful.
+Most of my day-to-day work sits between data engineering and applied ML: connecting language models to real data sources, setting up retrieval and observability, and building services that hold up in production.
 
-### Interests & Sharing
+### Outside Work
 
-When I’m not working on production systems, I’m usually reading ML papers and trying to implement them from scratch. Breaking down how algorithms work under the hood makes day-to-day engineering much more rewarding.
+In my spare time, I read machine learning papers and try implementing them from scratch to get a better feel for how the underlying math and algorithms work.
 
-I like sharing what I learn along the way—publishing code experiments here on GitHub, writing longer reflections on AI and engineering on Medium, and posting quick tech updates on my WhatsApp Channel.
+I put code experiments here on GitHub, write occasional posts on Medium, and share short tech updates on my WhatsApp Channel.
 
 ### Connect
 
